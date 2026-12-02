@@ -44,6 +44,7 @@ Please confirm these — I guessed from name alone:
 - `AUXFilled` → `auxiliary-filled`, `extra-solid`, `secondary-selected`
 - `AndroidFilled` → `android`, `robot`, `google-os`
 - `ArrowDown` → `down`, `south`, `descend`
+- `ArrowEnter` → `enter`, `return`, `submit`, `carriage-return`, `line-break`, `newline`
 - `ArrowLeft` → `left`, `west`, `back`
 - `ArrowPath` → `refresh`, `cycle`, `loop`
 - `ArrowRight` → `right`, `east`, `forward`
