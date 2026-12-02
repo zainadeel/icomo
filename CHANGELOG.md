@@ -56,6 +56,7 @@ All notable changes to `@ds-mo/icons` are documented here.
 
 ### Added
 
+- **icons:** `ArrowEnter` — corner arrow pointing left from a right-hand vertical, for the Enter/Return action, with `enter`, `return`, `submit`, `carriage-return`, `line-break`, and `newline` search aliases. Total: **457 icons** (406 system + 32 flags + 19 map).
 - **icons:** `TableAsterisk` — table grid with an asterisk, for freezing/pinning table columns, with `freeze-columns` / `frozen-columns`, `pin-columns`, `lock-columns`, and `sticky-columns` search aliases. Total: **456 icons** (405 system + 32 flags + 19 map).
 - **icons:** `ParagraphMic` — text lines with a microphone, with `transcript` / `transcription`, `dictation`, and `voice-to-text` / `speech-to-text` search aliases. Total: **455 icons** (404 system + 32 flags + 19 map).
 - **map:** `MapCheck`, `MapCircle`, and `MapFuelPump` — checkmark, ring, and fuel-pump marker glyphs, with `done` / `complete`, `ring` / `stop`, and `gas-station` / `fuel-stop` search aliases. Total: **454 icons** (403 system + 32 flags + 19 map).
