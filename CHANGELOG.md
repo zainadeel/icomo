@@ -4,6 +4,14 @@ All notable changes to `@ds-mo/icons` are documented here.
 
 ---
 
+## [8.7.0](https://github.com/zainadeel/icomo/compare/v8.6.0...v8.7.0) (2026-12-02)
+
+
+### Added
+
+* **icons:** add arrow enter icon ([669c1e8](https://github.com/zainadeel/icomo/commit/669c1e8be91fe829892638927e05e8fc8f86f3ba))
+* **icons:** add arrow enter icon ([7fd3d14](https://github.com/zainadeel/icomo/commit/7fd3d14c7fb76a786f741d1e04559624e70639fd))
+
 ## [8.6.0](https://github.com/zainadeel/icomo/compare/v8.5.1...v8.6.0) (2026-11-06)
 
 
