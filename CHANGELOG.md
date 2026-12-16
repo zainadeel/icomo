@@ -4,6 +4,14 @@ All notable changes to `@ds-mo/icons` are documented here.
 
 ---
 
+## [8.7.1](https://github.com/zainadeel/icomo/compare/v8.7.0...v8.7.1) (2026-12-16)
+
+
+### Fixed
+
+* **icons:** refresh camera icon artwork ([d9b9fa0](https://github.com/zainadeel/icomo/commit/d9b9fa0ed7cbe0498669caaed7d79f3826c677d8))
+* **icons:** refresh camera icon artwork ([db889e1](https://github.com/zainadeel/icomo/commit/db889e1ad0f6eb438f43abc3f3ff6ba726bc8f5b))
+
 ## [8.7.0](https://github.com/zainadeel/icomo/compare/v8.6.0...v8.7.0) (2026-12-02)
 
 
